@@ -4,6 +4,8 @@ A pure Java SE application (Java 17+) for managing department associations, stud
 
 **NEW**: Role-based login system with role-restricted menus (STUDENT, FACULTY, ASSOCIATION_MEMBER, ADMIN).
 
+> **Note**: Detailed documentation has been consolidated into [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md) which contains the complete contents of all project documentation files.
+
 ## Project Overview
 
 This is a **command-line application** with a menu-driven console UI that allows management of:
